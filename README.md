@@ -22,7 +22,7 @@ Abre http://localhost:5173. Para compilar, ejecuta `bun --bun run build`.
 | Compilación | Vite genera HTML, JavaScript y CSS en dist. | Verificado |
 | Sesión | Registra dos cuentas en ventanas separadas. Cierra sesión, vuelve a entrar y recarga la pestaña. | Verificado |
 | Envío | Crea el chat en una ventana y pulsa Actualizar lista en la otra. Envía en ambas direcciones y comprueba que cada mensaje aparece una sola vez. | Verificado |
-| Historial y reconexión | Recarga y reabre el chat. Desconecta un cliente, envía desde el otro y confirma que al regresar se recupera el mensaje. | Pendiente en navegador |
+| Historial y reconexión | Recarga y reabre el chat. Desconecta un cliente, envía desde el otro y confirma que al regresar se recupera el mensaje. | Verificado |
 | Cruce REST y socket | Envía por Postman con el token de un participante y observa el mensaje en el navegador. | Verificado |
 | Permisos | Con una tercera cuenta, verifica que consultar y enviar mensajes por REST devuelve 403. | Verificado en las pruebas del backend |
 | Diseño y entrada | Reduce el ancho de la ventana y confirma que los paneles se apilan. Escribe solo espacios y comprueba que el botón Enviar queda desactivado. |Verificado|
